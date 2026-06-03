@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LP3H DA'I Muda Indonesia Bukittinggi - Pendampingan Sertifikasi Halal</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        halalGreen: '#0F766E', 
+                        halalLightGreen: '#14B8A6',
+                        halalGold: '#D97706',  
+                        halalDark: '#111827',
+                        halalRed: '#DC2626', 
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Quicksand', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .heading-font { font-family: 'Quicksand', sans-serif; }
+        
+        /* Ukuran Foto Standar & Seragam (120px) */
+        .photo-circle-container {
+            width: 120px;
+            height: 120px;
+            background-color: #DC2626; 
+            border: 4px solid #D97706; 
+            border-radius: 50%;        
+            overflow: hidden;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.15);
+        }
+
+        .photo-circle-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            background-color: transparent;
+        }
+        
+        .img-kabid {
+            object-position: center 35% !important;
+        }
+
+        /* PERBAIKAN: Mengatur posisi foto Laela agar berada pas di tengah */
+        .img-laela {
+            object-position: center 28% !important;
+            transform: scale(0.90) !important; 
+        }
+
+        /* PERBAIKAN: Mengatur ukuran foto Hendri Novel agar pas di dalam lingkaran */
+        .img-hendri {
+            object-position: center center !important;
+            transform: scale(0.90) !important;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 antialiased">
+
+    <nav class="sticky top-0 z-50 bg-white/90 backdrop-blur-md border-b border-gray-100 shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center gap-3">
+                    <div class="w-12 h-12 rounded-xl overflow-hidden shadow-md bg-white flex items-center justify-center shrink-0">
+                        <img src="https://lh3.googleusercontent.com/d/1D48CwFGbl-fewPEDWHOnWMrP2EGJfoih" alt="Logo LP3H" class="w-full h-full object-contain">
+                    </div>
+                    <div class="shrink-0">
+                        <span class="heading-font font-bold text-base sm:text-lg text-halalGreen block leading-tight">LP3H PDMI</span>
+                        <span class="text-xs font-semibold text-halalGold tracking-wider uppercase block">Bukittinggi</span>
+                    </div>
+                    <div class="h-8 w-[1px] bg-gray-200 mx-1 hidden sm:block"></div>
+                    
+                    <div class="flex items-center gap-2.5">
+                        <div class="w-14 h-14 rounded-xl overflow-hidden bg-white p-1 flex items-center justify-center border border-gray-100 shadow-md shrink-0">
+                            <img src="https://lh3.googleusercontent.com/d/1ah63t7LvLssuA2QM4aM78vRKyLdHFWfE" alt="Logo BPJPH" class="w-full h-full object-contain">
+                        </div>
+                        <div class="hidden sm:block max-w-[180px] leading-tight">
+                            <span class="text-xs font-extrabold text-gray-850 block uppercase tracking-tight">BPJPH</span>
+                            <span class="text-[11px] font-bold text-gray-600 block leading-snug">Badan Penyelenggara Jaminan Produk Halal</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="#home" class="font-semibold text-gray-600 hover:text-halalGreen transition">Beranda</a>
+                    <a href="#syarat" class="font-semibold text-gray-600 hover:text-halalGreen transition">Syarat</a>
+                    <a href="#struktur" class="font-semibold text-gray-600 hover:text-halalGreen transition">Struktur</a>
+                    <a href="#edukasi" class="font-semibold text-gray-600 hover:text-halalGreen transition">Edukasi</a>
+                    <a href="https://bpjph.halal.go.id/" target="_blank" rel="noopener noreferrer" class="font-semibold text-gray-600 hover:text-halalGreen transition flex items-center gap-1">
+                        BPJPH <i class="fa-solid fa-arrow-up-right-from-square text-[10px] text-gray-400"></i>
+                    </a>
+                    <a href="#contact" class="bg-halalGreen text-white px-5 py-2.5 rounded-full font-bold hover:bg-halalLightGreen transition shadow-md shadow-halalGreen/20">Daftar Halal</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="relative overflow-hidden bg-gradient-to-b from-teal-50 to-white pt-16 pb-24 lg:pt-20 lg:pb-28">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid lg:grid-cols-12 gap-12 items-center">
+                <div class="lg:col-span-6 text-center lg:text-left">
+                    <span class="inline-flex items-center gap-2 bg-teal-100 text-halalGreen px-4 py-2 rounded-full text-sm font-bold mb-6">
+                        <i class="fa-solid fa-certificate text-xs text-halalGold"></i> Sertifikasi Halal Terpercaya
+                    </span>
+                    <h1 class="heading-font text-4xl sm:text-5xl lg:text-5xl font-bold text-halalDark leading-tight mb-6">
+                        Dampingi Usaha Anda, Hadirkan <span class="text-halalGreen border-b-4 border-halalGold/40">Berkah Bersama</span> LP3H Perkumpulan Da'i Muda Indonesia Bukittinggi
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 max-w-xl mx-auto lg:mx-0">
+                        Pastikan produk Anda memiliki kepastian halal. Proses mudah, transparan, dan dibimbing langsung oleh Tim Pendamping profesional.
+                    </p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
+                        <a href="#contact" class="bg-halalGreen text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-halalLightGreen transition shadow-lg shadow-halalGreen/30 text-center">
+                            Daftar Halal Sekarang <i class="fa-solid fa-arrow-right ml-2"></i>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="lg:col-span-6 space-y-4">
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-teal-100/70">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-teal-100 flex items-center justify-center text-halalGreen font-bold shrink-0">01</div>
+                            <div>
+                                <h3 class="font-bold text-base text-gray-900 heading-font">Self Declare (Gratis / Sehati)</h3>
+                                <p class="text-xs text-gray-600 mt-1">Khusus bagi pelaku usaha Mikro & Kecil dengan proses produk sederhana tanpa bahan berisiko.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-teal-100/70">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-amber-100 flex items-center justify-center text-halalGold font-bold shrink-0">02</div>
+                            <div>
+                                <h3 class="font-bold text-base text-gray-900 heading-font">Self Declare Mandiri</h3>
+                                <p class="text-xs text-gray-600 mt-1">Pernyataan halal mandiri bagi pelaku usaha dengan biaya pendaftaran swadaya/pihak ketiga.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-white p-5 rounded-2xl shadow-sm border border-teal-100/70">
+                        <div class="flex items-start gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-purple-100 flex items-center justify-center text-purple-700 font-bold shrink-0">03</div>
+                            <div>
+                                <h3 class="font-bold text-base text-gray-900 heading-font">Skema Reguler</h3>
+                                <p class="text-xs text-gray-600 mt-1">Untuk usaha skala besar atau produk dengan bahan berisiko yang memerlukan audit LPH.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="syarat" class="py-20 bg-gradient-to-b from-white to-gray-50 border-t border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-14">
+                <span class="inline-flex items-center gap-1.5 bg-amber-50 text-halalGold px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider mb-3 border border-amber-200">
+                    <i class="fa-solid fa-clipboard-list text-xs"></i> Alur & Dokumen
+                </span>
+                <h2 class="heading-font text-3xl sm:text-4xl font-bold text-halalDark mb-4">Syarat Pendaftaran Sertifikat Halal</h2>
+                <p class="text-gray-600">Siapkan dokumen-dokumen berikut sebelum melakukan pengajuan sertifikasi halal melalui skema *Self Declare*.</p>
+            </div>
+
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:border-halalGreen/30 hover:shadow-md transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-teal-50 flex items-center justify-center text-halalGreen text-xl mb-5 shadow-sm">
+                            <i class="fa-solid fa-address-card"></i>
+                        </div>
+                        <h3 class="heading-font font-bold text-gray-900 text-base mb-2">Identitas Pelaku Usaha</h3>
+                        <p class="text-xs text-gray-600 leading-relaxed">Menyiapkan Nomor Induk Berusaha (NIB) berbasis risiko yang aktif, KTP pemilik usaha, serta nomor WhatsApp aktif untuk koordinasi.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:border-halalGreen/30 hover:shadow-md transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-amber-50 flex items-center justify-center text-halalGold text-xl mb-5 shadow-sm">
+                            <i class="fa-solid fa-leaf"></i>
+                        </div>
+                        <h3 class="heading-font font-bold text-gray-900 text-base mb-2">Data Bahan Baku</h3>
+                        <p class="text-xs text-gray-600 leading-relaxed">Daftar nama bahan baku, bahan tambahan, serta bahan penolong yang digunakan. Pastikan bahan kritis sudah memiliki sertifikat halal sebelumnya.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:border-halalGreen/30 hover:shadow-md transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-purple-50 flex items-center justify-center text-purple-600 text-xl mb-5 shadow-sm">
+                            <i class="fa-solid fa-arrows-spin"></i>
+                        </div>
+                        <h3 class="heading-font font-bold text-gray-900 text-base mb-2">Proses Produk Halal (PPH)</h3>
+                        <p class="text-xs text-gray-600 leading-relaxed">Penjelasan singkat alur pembuatan produk secara higienis, mulai dari pemilihan bahan, pengolahan, pengemasan, hingga tahap penyajian.</p>
+                    </div>
+                </div>
+
+                <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100 hover:border-halalGreen/30 hover:shadow-md transition duration-300 flex flex-col justify-between">
+                    <div>
+                        <div class="w-12 h-12 rounded-xl bg-emerald-50 flex items-center justify-center text-emerald-600 text-xl mb-5 shadow-sm">
+                            <i class="fa-solid fa-utensils"></i>
+                        </div>
+                        <h3 class="heading-font font-bold text-gray-900 text-base mb-2">Data Produk & Foto</h3>
+                        <p class="text-xs text-gray-600 leading-relaxed">Menentukan nama produk secara tepat (tidak menggunakan nama yang mengarah ke hal haram) serta menyertakan foto kemasan/produk yang bersih.</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="mt-8 bg-teal-50/50 border border-teal-100 p-4 rounded-xl flex items-start gap-3 max-w-3xl mx-auto">
+                <i class="fa-solid fa-circle-info text-halalGreen mt-0.5 text-sm shrink-0"></i>
+                <p class="text-xs text-gray-600 leading-relaxed">
+                    <strong class="text-halalGreen">Catatan Penting:</strong> Khusus skema <span class="font-semibold">Self Declare (Gratis)</span>, produk wajib menggunakan bahan baku yang sudah dipastikan kehalalannya (positif list / bersertifikat) dan tidak menggunakan fasilitas produksi bersamaan dengan olahan non-halal.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="struktur" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="heading-font text-3xl sm:text-4xl font-bold text-halalDark mb-4">Struktur Organisasi</h2>
+                <p class="text-gray-600 italic">"Melayani dengan Hati, Menjaga Kualitas Produk Umat"</p>
+            </div>
+
+            <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-9 gap-6 mb-16 items-start">
+                <div class="text-center">
+                    <div class="photo-circle-container mb-3">
+                        <img src="https://lh3.googleusercontent.com/d/1xjofc9B6doc6zgUzze4EOTDke3-YuQbm" alt="Kepala Pengawas">
+                    </div>
+                    <h4 class="heading-font font-bold text-gray-900 text-xs sm:text-sm leading-tight">Latifah Putri Juita</h4>
+                    <p class="text-[10px] text-halalGold font-semibold uppercase mt-1">Pengawas PJPH Bukittinggi</p>
+                </div>
+
+                <div class="text-center">
+                    <div class="photo-circle-container mb-3">
+                        <img src="https://lh3.googleusercontent.com/d/1uoRDB10f8qe4t4scgisWKKFYIEzrEoW0" alt="Kepala PDMI LP3H">
+                    </div>
+                    <h4 class="heading-font font-bold text-gray-900 text-xs sm:text-sm leading-tight">Khairul Ramadhan, M.Pd., Gr. C.Pst</h4>
+                    <p class="text-[10px] text-halalGreen font-semibold uppercase mt-1"><b>Kepala LP3H PDMI</b></p>
+                </div>
+
+                <div class="text-center">
+                    <div class="photo-circle-container mb-3">
+                        <img src="https://lh3.googleusercontent.com/d/1znPLEHf3xxAA6R4Ivd0Yx2nKQXpE0D_X" alt="Sekretaris">
+                    </div>
+                    <h4 class="heading-font font-bold text-gray-900 text-xs sm:text-sm leading-tight">Zulhaji Nasution, M.Pd., Gr </h4>
+                    <p class="text-[10px] text-gray-500 font-semibold uppercase mt-1"><b>Sekretaris LP3H</b></p>
+                </div>
+
+                <div class="text-center">
+                    <div class="photo-circle-container mb-3">
+                        <img src="https://lh3.googleusercontent.com/d/1DN0UVrJF533j8hCrCDqKePv3YuPVJnMa" alt="Bendahara">
+                    </div>
+                    <h4 class="heading-font font-bold text-gray-900 text-xs sm:text-sm leading-tight">Gusri Abdullah, Lc., M.Pd</h4>
+                    <p class="text-[10px] text-gray-500 font-semibold uppercase mt-1"><b>Bendahara LP3H</b></p>
+                </div>
+
+                <div class="text-center">
+                    <div class="photo-circle-container mb-3">
+                        <img src="https://lh3.googleusercontent.com/d/1gbv3Tpf18p5bsBab6gc9cgWAueq5kc4o" alt="Kabid Edukasi" class="img-hendri"> 
+                    </div>
+                    <h4 class="heading-font font-bold text-gray-900 text-xs sm:text-sm leading-tight">Hendri Novel, M.Pd., Gr</h4>
+                    <p class="text-[9px] text-gray-500 font-semibold uppercase mt-1"><b>Manajer Marketing LP3H</b></p>
+                </div>
+
+                <div class="text-center">
+                    <div class="photo-circle-container mb-3">
+                        <img src="https://lh3.googleusercontent.com/d/1JGhvCDteYR7J3a6FYV6sKasrPtEg3OxS" alt="Manajer">
+                    </div>
+                    <h4 class="heading-font font-bold text-gray-900 text-xs sm:text-sm leading-tight">Sarwedi, S.Pd</h4>
+                    <p class="text-[10px] text-gray-500 font-semibold uppercase mt-1"><b>Manajer Pembinaan P3H</b></p>
+                </div>
+
+                <div class="text-center">
+                    <div class="photo-circle-container mb-3">
+                        <img src="https://lh3.googleusercontent.com/d/1lvTYAJq1uuPIheeyPgv3K9tIVQGugODC" alt="Bidang IT">
+                    </div>
+                    <h4 class="heading-font font-bold text-gray-900 text-xs sm:text-sm leading-tight">Muhammad Tafsir, S.Pd., Gr, M.Kom</h4>
+                    <p class="text-[10px] text-teal-600 font-semibold uppercase mt-1"><b>Kepala IT & Publikasi</b></p>
+                </div>
+
+                <div class="text-center">
+                    <div class="photo-circle-container mb-3">
+                        <img src="https://lh3.googleusercontent.com/d/1TZJCF4nOw72lhypKUa9gQtUtScAgix3u" alt="Deputi Design" class="img-laela">
+                    </div>
+                    <h4 class="heading-font font-bold text-gray-900 text-xs sm:text-sm leading-tight">Laela Markhamah, S.Pd</h4>
+                    <p class="text-[10px] text-teal-600 font-semibold uppercase mt-1"><b>Deputi Design Grafis LP3H</b></p>
+                </div>
+
+                <div class="text-center">
+                    <div class="photo-circle-container mb-3">
+                        <img src="https://lh3.googleusercontent.com/d/11UVHe-JEffj_x9NPSPHe-jyp5fUOQUDR" alt="Deputi Content"> 
+                    </div>
+                    <h4 class="heading-font font-bold text-gray-900 text-xs sm:text-sm leading-tight">Muhammad Habib, S.Ak</h4>
+                    <p class="text-[10px] text-teal-600 font-semibold uppercase mt-1"><b>Deputi Content Creator LP3H</b></p>
+                </div>
+            </div>
+
+            <div class="w-full bg-gradient-to-br from-teal-900 to-emerald-950 text-white rounded-3xl p-8 md:p-12 shadow-xl border-b-8 border-halalGold relative overflow-hidden mb-12">
+                <div class="absolute -right-10 -bottom-10 opacity-10 text-9xl">
+                    <i class="fa-solid fa-earth-asiapacific"></i>
+                </div>
+                
+                <div class="grid lg:grid-cols-12 gap-8 items-center relative z-10">
+                    <div class="lg:col-span-4 text-center lg:text-left border-b lg:border-b-0 lg:border-r border-teal-800/80 pb-6 lg:pb-0 lg:pr-8">
+                        <div class="inline-flex items-center gap-2 bg-emerald-500/20 text-emerald-300 text-xs font-bold px-3 py-1.5 rounded-full mb-3 uppercase tracking-wider">
+                            <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span> Jaringan Luas
+                        </div>
+                        <h3 class="heading-font font-bold text-2xl md:text-3xl text-white">Tim Pendamping (P3H) Nasional</h3>
+                        <div class="mt-4 inline-block bg-white/10 backdrop-blur-sm px-6 py-3 rounded-2xl border border-white/10">
+                            <span class="block text-4xl font-extrabold text-halalGold font-heading">50%+</span>
+                            <span class="block text-[10px] text-teal-200 uppercase tracking-widest font-semibold mt-0.5">Kuota Nasional Terpenuhi</span>
+                        </div>
+                    </div>
+                    
+                    <div class="lg:col-span-8 space-y-4">
+                        <h4 class="heading-font font-bold text-lg text-emerald-300">Akselerasi Jaminan Produk Halal di Seluruh Penjuru Nusantara</h4>
+                        <p class="text-sm md:text-base text-teal-100/90 leading-relaxed">
+                            Struktur operasional lembaga kami tidak terbatas oleh wilayah regional Sumatera Barat saja. Saat ini, <strong>LP3H Perkumpulan DA'I Muda Indonesia Bukittinggi</strong> telah diperkuat oleh jaringan strategis relawan dan kader profesional yang mencakup lebih dari <strong>50% total kuota tim pendamping P3H di Indonesia</strong>.
+                        </p>
+                        <p class="text-xs md:text-sm text-teal-200/80 leading-relaxed border-l-4 border-halalGold pl-4 py-1 bg-white/5 rounded-r-xl">
+                            Melalui jaringan distribusi nasional ini, kami siap memfasilitasi kebutuhan verifikasi berkas, validasi lapangan, kualifikasi bahan baku, serta konsultasi teknis berskala besar baik secara luring maupun daring bagi para pelaku UMKM di mana pun bisnis Anda berdomisili.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="w-full bg-gray-900 text-white rounded-3xl p-6 md:p-8 shadow-lg border border-gray-800">
+                <div class="flex flex-col md:flex-row justify-between items-start md:items-center border-b border-gray-800 pb-4 mb-6 gap-4">
+                    <div>
+                        <h3 class="heading-font font-bold text-xl text-white flex items-center gap-2">
+                            <i class="fa-solid fa-map-location-dot text-halalLightGreen"></i> Peta Wilayah Kerja P3H Nasional
+                        </h3>
+                        <p class="text-xs text-gray-400 mt-1">Distribusi penugasan kader pendamping LP3H DA'I Muda Indonesia secara berkala.</p>
+                    </div>
+                    <div class="flex items-center gap-3 bg-gray-800 px-4 py-2 rounded-xl text-xs font-semibold text-gray-300 border border-gray-700">
+                        <span class="w-2.5 h-2.5 rounded-full bg-halalLightGreen inline-block animate-pulse"></span> Titik Pendamping Aktif
+                    </div>
+                </div>
+
+                <div class="grid lg:grid-cols-12 gap-6 items-stretch">
+                    <div class="lg:col-span-8 h-72 sm:h-96 rounded-2xl overflow-hidden border border-gray-700 shadow-inner relative">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d16300643.02324916!2d108.73946059275143!3d-2.4241697284687132!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2c4c07d7496404b7%3A0xe37b4de71badf485!2sIndonesia!5e0!3m2!1sid!2sid!4v1710000000000!5m2!1sid!2sid" 
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+                        </iframe>
+                    </div>
+
+                    <div class="lg:col-span-4 bg-gray-800/50 border border-gray-800 rounded-2xl p-4 flex flex-col justify-between">
+                        <div>
+                            <h4 class="text-xs font-bold text-halalGold uppercase tracking-wider mb-3 heading-font">Klaster Utama Distribusi</h4>
+                            <div class="space-y-2.5">
+                                <div class="flex items-center justify-between p-2 rounded-xl bg-gray-800 hover:bg-gray-750 transition text-xs">
+                                    <span class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-red-500"></i> Region I (Sumatera)</span>
+                                    <span class="font-bold text-halalLightGreen">Aktif</span>
+                                </div>
+                                <div class="flex items-center justify-between p-2 rounded-xl bg-gray-800 hover:bg-gray-750 transition text-xs">
+                                    <span class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-blue-500"></i> Region II (Jawa & Bali)</span>
+                                    <span class="font-bold text-halalLightGreen">Aktif</span>
+                                </div>
+                                <div class="flex items-center justify-between p-2 rounded-xl bg-gray-800 hover:bg-gray-750 transition text-xs">
+                                    <span class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-amber-500"></i> Region III (Kalimantan)</span>
+                                    <span class="font-bold text-halalLightGreen">Aktif</span>
+                                </div>
+                                <div class="flex items-center justify-between p-2 rounded-xl bg-gray-800 hover:bg-gray-750 transition text-xs">
+                                    <span class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-purple-500"></i> Region IV (Sulawesi)</span>
+                                    <span class="font-bold text-halalLightGreen">Aktif</span>
+                                </div>
+                                <div class="flex items-center justify-between p-2 rounded-xl bg-gray-800 hover:bg-gray-750 transition text-xs">
+                                    <span class="flex items-center gap-2"><i class="fa-solid fa-location-dot text-emerald-500"></i> Region V (Nusa Tenggara - Papua)</span>
+                                    <span class="font-bold text-gray-400">Tahap Expansion</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="mt-4 pt-4 border-t border-gray-700/60 text-[11px] text-gray-400 leading-relaxed">
+                            <i class="fa-solid fa-info-circle text-halalGold mr-1"></i> Pelaku usaha di luar Sumatera Barat tetap dapat dilayani secara kolektif oleh utusan pendamping domisili terdekat.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="edukasi" class="py-20 bg-emerald-50/50 border-t border-b border-teal-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row justify-between items-center mb-12 gap-4">
+                <div class="text-center md:text-left">
+                    <h2 class="heading-font text-3xl sm:text-4xl font-bold text-halalDark mb-2">Edukasi & Pentingnya Sertifikasi Halal</h2>
+                    <p class="text-gray-600">Pelajari tata cara, regulasi, serta alasan utama mengapa produk Anda wajib memiliki jaminan kehalalan resmi.</p>
+                </div>
+                <button onclick="toggleModalVideo(true)" class="bg-halalGold text-white px-5 py-3 rounded-xl font-bold hover:bg-amber-600 transition shadow-md flex items-center gap-2 text-sm shrink-0">
+                    <i class="fa-solid fa-circle-plus"></i> Tambah Video Edukasi
+                </button>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-8 items-start">
+                <div id="videoContainer" class="lg:col-span-8 grid sm:grid-cols-2 gap-6">
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 flex flex-col">
+                        <div class="aspect-video bg-gray-900 relative">
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Edukasi Halal 1" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                        </div>
+                        <div class="p-5 flex-grow">
+                            <span class="text-[10px] uppercase tracking-wider font-extrabold text-halalGreen bg-teal-50 px-2.5 py-1 rounded-md">Regulasi</span>
+                            <h3 class="heading-font font-bold text-gray-950 mt-3 text-base leading-snug">Cara Mudah Daftar Sertifikasi Halal Gratis (Self Declare)</h3>
+                            <p class="text-xs text-gray-500 mt-2 line-clamp-2">Panduan lengkap mengenai syarat and alur pengajuan sertifikasi halal skema self declare untuk UMKM.</p>
+                        </div>
+                    </div>
+
+                    <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 flex flex-col">
+                        <div class="aspect-video bg-gray-900 relative">
+                            <iframe class="w-full h-full" src="https://www.youtube.com/embed/cpr8MzLBMU4" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+                        </div>
+                        <div class="p-5 flex-grow">
+                            <span class="text-[10px] uppercase tracking-wider font-extrabold text-halalGold bg-amber-50 px-2.5 py-1 rounded-md">Sosialisasi</span>
+                            <h3 class="heading-font font-bold text-gray-950 mt-3 text-base leading-snug">Cara Mudah Membuat Nomor Induk Berusaha (NIB) Cukup 10 Menit Gratis</h3>
+                            <p class="text-xs text-gray-500 mt-2 line-clamp-2">Panduan Lengkap Mengenai Langkah Pendaftaran Nomor Induk Berusaha (NIB) Full Sebelum Mendaftar Self Declare.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-4 bg-white rounded-3xl p-6 shadow-sm border border-teal-100">
+                    <h3 class="heading-font font-bold text-xl text-halalDark border-b pb-3 mb-4 flex items-center gap-2">
+                        <i class="fa-solid fa-shield-halal text-halalGreen"></i> Mengapa Harus Bersertifikat Halal?
+                    </h3>
+                    <div class="space-y-4">
+                        <div class="flex gap-3 items-start">
+                            <div class="w-8 h-8 rounded-full bg-teal-50 flex items-center justify-center shrink-0 text-halalGreen">
+                                <i class="fa-solid fa-gavel text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-900 heading-font">Kepatuhan Hukum (Regulasi)</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Sesuai UU No. 33 Tahun 2014, penahapan kewajiban bersertifikat halal sudah berlaku guna menjamin perlindungan konsumen.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-3 items-start">
+                            <div class="w-8 h-8 rounded-full bg-amber-50 flex items-center justify-center shrink-0 text-halalGold">
+                                <i class="fa-solid fa-heart text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-900 heading-font">Meningkatkan Kepercayaan Konsumen</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Logo halal resmi BPJPH memberikan ketenangan batin, rasa aman, serta kepastian kualitas bagi para pembeli/pelanggan Anda.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-3 items-start">
+                            <div class="w-8 h-8 rounded-full bg-purple-50 flex items-center justify-center shrink-0 text-purple-600">
+                                <i class="fa-solid fa-chart-line text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-900 heading-font">Perluasan Pangsa Pasar</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Membuka kesempatan produk masuk ke jaringan ritel modern, pusat perbelanjaan, hingga menembus pasar ekspor global.</p>
+                            </div>
+                        </div>
+
+                        <div class="flex gap-3 items-start">
+                            <div class="w-8 h-8 rounded-full bg-emerald-50 flex items-center justify-center shrink-0 text-emerald-600">
+                                <i class="fa-solid fa-award text-sm"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-sm text-gray-900 heading-font">Nilai Jual Lebih Tinggi</h4>
+                                <p class="text-xs text-gray-600 mt-0.5">Menjadi pembeda utama sekaligus keunggulan kompetitif (Unique Selling Point) dibanding produk kompetitor sejenis.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="modalVideo" class="fixed inset-0 z-50 overflow-y-auto hidden bg-black/60 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="bg-white w-full max-w-md rounded-2xl shadow-xl border border-gray-100 overflow-hidden transform transition-all">
+            <div class="bg-halalDark text-white p-6 flex justify-between items-center">
+                <h3 class="heading-font font-bold text-lg flex items-center gap-2">
+                    <i class="fa-solid fa-video text-halalLightGreen"></i> Input Video Edukasi Baru
+                </h3>
+                <button onclick="toggleModalVideo(false)" class="text-gray-400 hover:text-white transition text-xl">
+                    <i class="fa-solid fa-xmark"></i>
+                </button>
+            </div>
+            <div class="p-6 space-y-4">
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Judul Video</label>
+                    <input type="text" id="v_judul" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-halalGreen" placeholder="Contoh: Alur Audit Skema Reguler">
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Kategori</label>
+                    <select id="v_kategori" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-halalGreen bg-white">
+                        <option value="Regulasi">Regulasi</option>
+                        <option value="Sosialisasi">Sosialisasi</option>
+                        <option value="Tutorial">Tutorial</option>
+                    </select>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Link URL Embed YouTube</label>
+                    <input type="text" id="v_url" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-halalGreen" placeholder="https://www.youtube.com/embed/kode-video">
+                    <p class="text-[10px] text-gray-400 mt-1 leading-tight"><i class="fa-solid fa-circle-info"></i> Gunakan link embed YouTube. Klik Share di YouTube -> Embed -> Ambil isi atribut src-nya.</p>
+                </div>
+                <div>
+                    <label class="block text-xs font-bold text-gray-700 uppercase mb-1">Deskripsi Singkat</label>
+                    <textarea id="v_deskripsi" rows="3" class="w-full px-4 py-2.5 rounded-xl border border-gray-200 text-sm focus:outline-none focus:border-halalGreen" placeholder="Tulis ringkasan isi video edukasi..."></textarea>
+                </div>
+                <div class="flex gap-3 pt-2">
+                    <button onclick="toggleModalVideo(false)" class="w-1/3 bg-gray-100 text-gray-700 py-3 rounded-xl font-bold text-sm hover:bg-gray-200 transition">Batal</button>
+                    <button onclick="simpanVideo()" class="w-2/3 bg-halalGreen text-white py-3 rounded-xl font-bold text-sm hover:bg-halalLightGreen transition shadow-md shadow-halalGreen/10">Publish Video</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="contact" class="py-20 bg-gradient-to-b from-gray-50 to-teal-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="heading-font text-3xl sm:text-4xl font-bold text-halalDark mb-4">Hubungi Kami</h2>
+                <p class="text-gray-600 italic">Pendaftaran langsung terhubung ke WhatsApp Admin</p>
+            </div>
+
+            <div class="grid lg:grid-cols-12 gap-12 items-start">
+                <div class="lg:col-span-8 grid md:grid-cols-2 gap-8">
+                    <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100">
+                        <h3 class="heading-font font-bold text-lg mb-6"><i class="fa-solid fa-store mr-2 text-halalGreen"></i>Daftar Sertifikat Halal</h3>
+                        <div class="space-y-4">
+                            <input type="text" id="h_nama" class="w-full px-4 py-2 rounded-lg border border-gray-200 text-sm" placeholder="Nama Lengkap Pemilik">
+                            <textarea id="h_alamat" class="w-full px-4 py-2 rounded-lg border border-gray-200 text-sm" placeholder="Alamat Usaha & Produk"></textarea>
+                            <input type="tel" id="h_wa" class="w-full px-4 py-2 rounded-lg border border-gray-200 text-sm" placeholder="Nomor WA Aktif">
+                            <button onclick="kirimHalal()" class="w-full bg-halalGreen text-white py-3 rounded-xl font-bold hover:bg-halalLightGreen transition">Kirim Via WA</button>
+                        </div>
+                    </div>
+
+                    <div class="bg-white p-6 rounded-2xl shadow-md border border-gray-100">
+                        <h3 class="heading-font font-bold text-lg mb-6"><i class="fa-solid fa-user-plus mr-2 text-halalGold"></i>Daftar Menjadi P3H</h3>
+                        <div class="space-y-4">
+                            <input type="text" id="p_nama" class="w-full px-4 py-2 rounded-lg border border-gray-200 text-sm" placeholder="Nama Lengkap">
+                            <input type="text" id="p_domisili" class="w-full px-4 py-2 rounded-lg border border-gray-200 text-sm" placeholder="Alamat Domisili">
+                            <input type="tel" id="p_wa" class="w-full px-4 py-2 rounded-lg border border-gray-200 text-sm" placeholder="Nomor WA Aktif">
+                            <button onclick="kirimP3H()" class="w-full bg-halalDark text-white py-3 rounded-xl font-bold hover:bg-gray-800 transition">Kirim Via WA</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="lg:col-span-4 space-y-6">
+                    <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-100">
+                        <h3 class="heading-font font-bold text-xl mb-4 text-gray-900">Lokasi & Kontak</h3>
+                        <div class="space-y-4 text-sm text-gray-600 border-b pb-4 mb-4">
+                            <p><i class="fa-solid fa-map-location text-halalGreen mr-2 w-5 text-center"></i>Jl. By Pass, Kubu Gulai Bancah, Kec. Mandiangin Koto Selayan, Kota Bukittinggi, Sumatera Barat.</p>
+                            <p><i class="fa-brands fa-whatsapp text-halalGreen mr-2 w-5 text-center"></i> +6282382456664</p>
+                            <p><i class="fa-solid fa-envelope text-halalGreen mr-2 w-5 text-center"></i>suksesrasyid@gmail.com</p>
+                        </div>
+                        
+                        <h4 class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-3 heading-font">Media Sosial Resmi</h4>
+                        <div class="grid grid-cols-2 gap-3 text-xs">
+                            <a href="https://www.instagram.com/pdmibukittinggi?igsh=MXA4bnplMm11bzltNw==" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 p-2.5 rounded-xl border border-gray-100 bg-gray-50 text-gray-700 hover:text-pink-600 hover:bg-pink-50 hover:border-pink-200 transition font-semibold">
+                                <i class="fa-brands fa-instagram text-base"></i> Instagram
+                            </a>
+                            <a href="https://www.facebook.com/share/g/1Bm1Kapj3t/" target="_blank" rel="noopener noreferrer" class="flex items-center gap-2 p-2.5 rounded-xl border border-gray-100 bg-gray-50 text-gray-700 hover:text-blue-600 hover:bg-blue-50 hover:border-blue-200 transition font-semibold">
+                                <i class="fa-brands fa-facebook text-base"></i> Facebook
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="w-full h-64 rounded-2xl overflow-hidden shadow-md border-4 border-white">
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3989.3330206109315!2d100.35415897451241!3d-0.27318723524673053!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2fd538a0f90e66ad%3A0x7d0180905fc1a629!2sGadut%2C%20Kec.%20Tilatang%20Kamang%2C%20Kabupaten%20Agam%2C%20Sumatera%20Barat!5e0!3m2!1sid!2sid!4v1710000000000!5m2!1sid!2sid" 
+                            width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-halalDark text-gray-400 py-12 text-center border-t border-gray-800">
+        <div class="max-w-7xl mx-auto px-4">
+            <p class="heading-font text-white font-bold text-lg mb-2">LP3H PDMI Bukittinggi</p>
+            <p class="text-sm mb-6">Mendampingi UMKM Indonesia menuju produk yang berkah dan tersertifikasi halal.</p>
+            <div class="h-[1px] bg-gray-800 w-24 mx-auto mb-6"></div>
+            <p class="text-xs">© 2026 LP3H PDMI Bukittinggi. Creat By Muhammad Tafsir, S.Pd., M.Kom ©</p>
+        </div>
+    </footer>
+
+    <script>
+        const WA_ADMIN = "6282382456664";
+
+        function toggleModalVideo(show) {
+            const modal = document.getElementById('modalVideo');
+            if (show) {
+                modal.classList.remove('hidden');
+            } else {
+                modal.classList.add('hidden');
+                document.getElementById('v_judul').value = '';
+                document.getElementById('v_url').value = '';
+                document.getElementById('v_deskripsi').value = '';
+            }
+        }
+
+        function simpanVideo() {
+            const presidentialTitle = document.getElementById('v_judul').value.trim();
+            const kategori = document.getElementById('v_kategori').value;
+            let url = document.getElementById('v_url').value.trim();
+            const deskripsi = document.getElementById('v_deskripsi').value.trim();
+
+            if (!presidentialTitle || !url || !deskripsi) {
+                alert('Mohon isi semua data formulir video terlebih dahulu!');
+                return;
+            }
+
+            if (url.includes('watch?v=')) {
+                url = url.replace('watch?v=', 'embed/');
+            } else if (url.includes('youtu.be/')) {
+                url = url.replace('youtu.be/', 'youtube.com/embed/');
+            }
+
+            const badgeColor = kategori === 'Regulasi' ? 'text-halalGreen bg-teal-50' : 'text-halalGold bg-amber-50';
+
+            const videoHtml = `
+                <div class="bg-white rounded-2xl overflow-hidden shadow-sm border border-gray-100 flex flex-col">
+                    <div class="aspect-video bg-gray-900 relative">
+                        <iframe class="w-full h-full" src="${url}" title="${presidentialTitle}" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    </div>
+                    <div class="p-5 flex-grow">
+                        <span class="text-[10px] uppercase tracking-wider font-extrabold ${badgeColor} px-2.5 py-1 rounded-md">${kategori}</span>
+                        <h3 class="heading-font font-bold text-gray-950 mt-3 text-base leading-snug">${presidentialTitle}</h3>
+                        <p class="text-xs text-gray-500 mt-2 line-clamp-2">${deskripsi}</p>
+                    </div>
+                </div>
+            `;
+
+            document.getElementById('videoContainer').insertAdjacentHTML('beforeend', videoHtml);
+            toggleModalVideo(false);
+        }
+
+        function kirimHalal() {
+            const nama = document.getElementById('h_nama').value.trim();
+            const alamat = document.getElementById('h_alamat').value.trim();
+            const wa = document.getElementById('h_wa').value.trim();
+
+            if (!nama || !alamat || !wa) {
+                alert('Mohon lengkapi semua data pendaftaran Sertifikat Halal!');
+                return;
+            }
+
+            const teks = `Halo Admin LP3H PDMI Bukittinggi,\n\nSaya ingin mendaftar *Sertifikasi Halal* dengan data berikut:\n\n• *Nama Pemilik:* ${nama}\n• *Alamat & Produk:* ${alamat}\n• *No. WhatsApp:* ${wa}\n\nMohon untuk dipandu proses selanjutnya. Terima kasih.`;
+            const linkWa = `https://api.whatsapp.com/send?phone=${WA_ADMIN}&text=${encodeURIComponent(teks)}`;
+            window.open(linkWa, '_blank');
+        }
+
+        function kirimP3H() {
+            const nama = document.getElementById('p_nama').value.trim();
+            const domisili = document.getElementById('p_domisili').value.trim();
+            const wa = document.getElementById('p_wa').value.trim();
+
+            if (!nama || !domisili || !wa) {
+                alert('Mohon lengkapi semua data pendaftaran P3H!');
+                return;
+            }
+
+            const teks = `Halo Admin LP3H PDMI Bukittinggi,\n\nSaya berminat untuk bergabung menjadi *Tim Pendamping P3H Nasional* dengan data diri:\n\n• *Nama Lengkap:* ${nama}\n• *Domisili:* ${domisili}\n• *No. WhatsApp:* ${wa}\n\nMohon informasi terkait jadwal pelatihan terdekat. Terima kasih.`;
+            const linkWa = `https://api.whatsapp.com/send?phone=${WA_ADMIN}&text=${encodeURIComponent(teks)}`;
+            window.open(linkWa, '_blank');
+        }
+    </script>
+</body>
+</html>
